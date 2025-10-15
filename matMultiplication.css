@@ -1,0 +1,433 @@
+/* *{
+  font-family: "Quicksand", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  
+}
+
+.container{
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(187, 120, 242);
+    width: 70vmin;
+    height: 45vmin;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 5px;
+}
+.nav{
+    position: fixed;
+    top: 0;
+    height: 30%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: antiquewhite;
+}
+.orderOfA {
+    background-color: aqua;
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.orderOfB {
+    background-color: aqua;
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+input {
+  height: 25px;
+  max-width: 30px;
+  text-decoration: none;
+}
+input:focus,
+input:hover {
+  outline: none;
+  border-color: rgba(129, 140, 248);
+  background-color: #fff;
+  box-shadow: 0 0 0 5px rgb(129 140 248 / 30%);
+  
+}
+.myDiv {
+  gap: 2px;
+  display: flex;
+  background-color: aliceblue;
+  border: none;
+}
+.matrixA{
+  margin-top: 70px;
+  background-color: aliceblue;
+   max-width: 265px;
+  height: 160px;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 8px;
+  border-radius: 19%;
+  border-right: 3px solid black;
+  border-left: 3px solid black;
+  opacity: 0;
+}
+.matrixB{
+  margin-top: 70px;
+  background-color: aliceblue;
+   max-width: 265px;
+  height: 160px;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 8px;
+  border-radius: 19%;
+  border-right: 3px solid black;
+  border-left: 3px solid black;
+  opacity: 0;
+}
+.resultConatiner{
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 80%;
+  right: 38%;
+  transform: translate(-50%, -50%);
+  background-color: rgb(158, 54, 226);
+  height: 35vmin;
+  width: 30vmin;
+}
+.Result{
+  background-color: aliceblue;
+   max-width: 265px;
+  height: 160px;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 8px;
+  border-radius: 19%;
+  border-right: 3px solid black;
+  border-left: 3px solid black;
+  margin-bottom: 25px;
+  opacity: 0;
+}
+.result-btn{
+  position: fixed;
+  bottom: 10px;
+  right: 40%;
+} */
+
+/* ===== Modern UI Redesign ===== */
+/* ===== Modern UI + Dark Mode + Animations ===== */
+:root {
+  --bg: #f5f6fa;
+  --text: #1f2937;
+  --card-bg: #ffffff;
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --success: #10b981;
+  --success-hover: #059669;
+  --border: #e5e7eb;
+}
+
+body.dark-mode {
+  --bg: #1e1e2e;
+  --text: #e5e7eb;
+  --card-bg: #2a2a3d;
+  --accent: #818cf8;
+  --accent-hover: #6366f1;
+  --success: #34d399;
+  --success-hover: #059669;
+  --border: #3f3f46;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+.mydict{
+  margin-top: 40px;
+  text-align: center;
+}
+.mydict div {
+  
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+  justify-content: center;
+}
+
+.mydict input[type="radio"] {
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.mydict input[type="radio"]:checked + span {
+  box-shadow: 0 0 0 0.0625em #0043ed;
+  background-color: #dee7ff;
+  z-index: 1;
+  color: #0043ed;
+}
+
+label span {
+  display: block;
+  cursor: pointer;
+  background-color: #fff;
+  padding: 0.375em .75em;
+  position: relative;
+  margin-left: .0625em;
+  box-shadow: 0 0 0 0.0625em #b5bfd9;
+  letter-spacing: .05em;
+  color: #3e4963;
+  text-align: center;
+  transition: background-color .5s ease;
+}
+a{
+  text-decoration: none;
+  font-weight: 700;
+}
+
+label:first-child span {
+  border-radius: .375em 0 0 .375em;
+}
+
+label:last-child span {
+  border-radius: 0 .375em .375em 0;
+}
+h1 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* --- Navigation --- */
+.nav {
+  width: 100%;
+  background: var(--card-bg);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* --- Theme Toggle --- */
+.theme-toggle {
+  
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 0.8rem;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.theme-toggle:hover {
+  background: var(--accent-hover);
+  transform: scale(1.1);
+}
+
+.orderOfA,
+.orderOfB {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: background 0.3s, border 0.3s;
+}
+
+/* --- Buttons --- */
+button {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+button:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+}
+
+/* --- Select Dropdown --- */
+select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--card-bg);
+  font-size: 0.95rem;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* --- Container --- */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3rem;
+  margin-top: 4rem;
+  flex-wrap: wrap;
+  background-color: #6366f1;
+  border-radius: 5px;
+}
+
+/* --- Matrix Boxes --- */
+.sign {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 70px;
+  color: rgb(0, 0, 0);
+  opacity: 0;
+}
+.matrixA,
+.matrixB {
+  margin-bottom: 40px;
+   /* margin-top: 70px; */
+  background-color: aliceblue;
+   max-width: 265px;
+  height: 160px;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 8px;
+  border-radius: 19%;
+  border-right: 3px solid black;
+  border-left: 3px solid black;
+  opacity: 0;
+}
+
+/* --- Matrix Inputs --- */
+input {
+  height: 30px;
+  width: 40px;
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  margin: 2px;
+  background: var(--card-bg);
+  color: var(--text);
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+}
+
+/* --- Result Container --- */
+.resultConatiner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--card-bg);
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  margin-top: 3rem;
+  min-width: 280px;
+  max-width: 90vw;
+  transition: background 0.3s, color 0.3s;
+  animation: fadeIn 0.7s ease forwards;
+  margin-bottom: 25px;
+}
+
+.Result {
+  background-color: aliceblue;
+   max-width: 265px;
+  height: 160px;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 8px;
+  border-radius: 19%;
+  border-right: 3px solid black;
+  border-left: 3px solid black;
+  margin-bottom: 25px;
+  opacity: 0;
+}
+
+/* --- Calculate Button --- */
+.result-btn {
+  background: var(--success);
+}
+
+.result-btn:hover {
+  background: var(--success-hover);
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+}
+
+/* --- Fade-in Animation --- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .orderOfA,
+  .orderOfB {
+    flex-direction: column;
+  }
+
+  .matrixA,
+  .matrixB,
+  .resultConatiner {
+    width: 90%;
+  }
+}
+

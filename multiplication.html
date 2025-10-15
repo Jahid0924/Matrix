@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrix Multiplication</title>
+  <link rel="stylesheet" href="matMultiplication.css" />
+</head>
+<body>
+    <div class="mydict">
+      <div>
+          <label>
+          <input type="radio" name="radio" checked="">
+          <span><a href="multiplication.html">Matrix Multiplication</a></span>
+        </label>
+        <label>
+          <input type="radio" name="radio" >
+          <span><a href="index.html">Determinant</a></span>
+          
+        </label>
+        <label>
+          <input type="radio" name="radio">
+          <span><a href="inverse.html">Matrix</a></span>
+        </label>
+      
+        
+        
+      </div>
+    </div>
+    <h1>Matrix Multiplication</h1>
+  <div class="container">
+    <div class="nav">
+      <!-- Order Of Matrix A -->
+      <div class="orderOfA">
+        <select name="orders" id="O.A">
+          <option value="order" selected>Order</option>
+          <option value="1x2">1x2</option>
+          <option value="2x1">2x1</option>
+          <option value="2x2">2x2</option>
+          <option value="3x1">3x1</option>
+          <option value="1x3">1x3</option>
+          <option value="3x2">3x2</option>
+          <option value="2x3">2x3</option>
+          <option value="3x3">3x3</option>
+        </select>
+        <button class="btn">Set</button>
+      </div>
+
+      <!-- Order Of Matrix B -->
+      <div class="orderOfB">
+        <span id="O.B.R">order x</span>
+        <select name="orders" id="O.B.C">
+          <option value="order" selected>Order</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+        </select>
+        <button class="btn2">Set</button>
+      </div>
+
+      <!-- Dark Mode Toggle -->
+      <button id="theme-toggle" class="theme-toggle">🌙</button>
+    </div>
+
+    <div class="matrixA"></div>
+    <span class="sign">x</span>
+    <div class="matrixB"></div>
+  </div>
+
+  <div class="resultConatiner">
+    <div class="Result"></div>
+    <button class="result-btn">Calculate Result</button>
+  </div>
+
+  <script>
+    // Dark mode toggle logic
+    const toggle = document.getElementById("theme-toggle");
+    const body = document.body;
+    const savedTheme = localStorage.getItem("theme");
+
+    if (savedTheme === "dark") {
+      body.classList.add("dark-mode");
+      toggle.textContent = "☀️";
+    }
+
+    toggle.addEventListener("click", () => {
+      body.classList.toggle("dark-mode");
+      const dark = body.classList.contains("dark-mode");
+      toggle.textContent = dark ? "☀️" : "🌙";
+      localStorage.setItem("theme", dark ? "dark" : "light");
+    });
+  </script>
+
+  <script src="matrix_multi.js"></script>
+</body>
+</html>
